@@ -1,0 +1,29 @@
+# Expense Tracker
+
+A simple command-line expense tracker built in Python. Log expenses by category, save them to a CSV file, and reload them on demand.
+
+## Features
+
+- Add expenses with category, amount, and date
+- Save expenses to a CSV file
+- Load expenses back in from CSV
+- (Coming soon) Category and monthly spending summaries
+- (Coming soon) Interactive CLI menu
+
+## Tech Stack
+
+- Python
+- Built-in `csv` module for file I/O
+
+## Usage
+
+```python
+tracker = ExpenseTracker()
+tracker.add_expense('food', '12', '7/7/2026')
+tracker.save_to_csv()
+tracker.load_from_csv()
+```
+
+## Project Status
+
+Actively in development as a Python practice project. Next up: category/month summaries and a CLI menu.
